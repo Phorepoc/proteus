@@ -4,6 +4,7 @@
 # release.yml -- the Proteus SIS (x32), built by the pdk's package.yml on every push to main. When the
 # commits since the last release ask for one (Conventional Commits: feat = minor, fix/perf = patch, breaking = major;
 # the pdk's tools/ci/next_version.sh), they are released under that version; Catalogue finds them through the index.
+# (2026-11-29: a 2026-11-23 docs commit with a non-Conventional subject failed this check; the public hooks now lint subjects before commit.)
 name: release
 
 on:
